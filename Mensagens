@@ -1,0 +1,16 @@
+import tkinter as tk
+
+def mudar_texto(mensagem):
+    rotulo.config(text=mensagem)
+
+janela = tk.Tk()
+janela.title("Mensagens")
+
+rotulo = tk.Label(janela, text="Escolha uma opção:")
+rotulo.pack(pady=10)
+
+tk.Button(janela, text="Bom dia!", command=lambda: mudar_texto("Bom dia")).pack()
+tk.Button(janela, text="Boa tarde!", command=lambda: mudar_texto("Boa tarde")).pack()
+tk.Button(janela, text="Boa noite!", command=lambda: mudar_texto("Boa noite")).pack()
+
+janela.mainloop()
